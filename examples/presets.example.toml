@@ -1,0 +1,13 @@
+# Example render settings for examples/render_examples.py (copy and edit).
+# preset: chill | step ; seconds is rounded up to whole bars ; seed changes only the noise percussion.
+
+[[render]]
+preset = "chill"
+seconds = 15
+out = "out/chill_15s.wav"
+
+[[render]]
+preset = "step"
+bars = 8
+seed = 3
+out = "out/step_8bars.wav"

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synth-bgm"
+version = "0.1.0"
+description = "Royalty-free background music synthesized from scratch with the Python standard library"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+synth-bgm = "synth_bgm.__main__:main"
+
+[tool.setuptools]
+packages = ["synth_bgm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

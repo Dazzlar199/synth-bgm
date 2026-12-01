@@ -1,0 +1,13 @@
+.env
+# rendered audio
+*.wav
+*.mp3
+out/
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
